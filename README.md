@@ -1,0 +1,5 @@
+### FoodieGo Project Overview
+
+FoodieGo is a front-end web application designed to simulate a modern food delivery platform. The project provides a responsive landing page that includes a navigation bar, a hero section with call-to-action buttons, and a detailed menu displaying various dishes such as burgers, salads, and pizza. The layout is structured using HTML5 for semantic clarity and styled with CSS3, utilizing Flexbox and Grid to ensure the design remains organized and visually appealing across different sections. 
+
+On the functional side, the application includes a JavaScript-driven search feature that allows users to filter the popular dishes section in real-time based on their input. The codebase is divided into three primary files: index.html for the page content, style.css for the visual design, and script.js for the interactive search logic. This project serves as a clean demonstration of building a fast, user-friendly interface for online food ordering and menu exploration.
