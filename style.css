@@ -1,0 +1,40 @@
+body { font-family: Arial; margin:0; }
+
+.nav {
+  display:flex;
+  justify-content:space-between;
+  padding:15px;
+  background:black;
+  color:white;
+}
+
+.hero {
+  height:90vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+}
+
+.btn {
+  padding:10px 20px;
+  background:red;
+  color:white;
+  text-decoration:none;
+}
+
+.section { padding:40px; text-align:center; }
+
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,200px);
+  gap:20px;
+  justify-content:center;
+}
+
+.food-card {
+  padding:10px;
+  border:1px solid #ccc;
+}
+
+.food-card img { width:100%; }
